@@ -36,6 +36,6 @@ Another way to use it is using C# interactive environment inside Visual Studio. 
 ## Getting started to expand it
 Since this is a building-wheel project, I build the infrastructure and then enjoyed writing my implementations of models and algorithms and I hope you can have similar pleasure as I do. I am very open to communication for any enhancement and love to merge more exciting improvement into the master branch. However, I do have some restrictions for merging request due to my programming level.
 
-There are a lot of on-going project in the [`Projects` tab](https://github.com/gokurakujoudo/MathFuncConsole/projects) and you can work on any of it at any time. Also, writing unit tests and Wiki are welcomed.
+There are a lot of on-going project in the [Projects tab](https://github.com/gokurakujoudo/MathFuncConsole/projects) and you can work on any of it at any time. Also, writing unit tests and Wiki are welcomed.
 
 This project may be under huge refactoring occasionally, some higher level of abstraction may take place so that don't panic if you see a big difference in code structure. 
